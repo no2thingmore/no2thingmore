@@ -1,4 +1,4 @@
-### 🟧 프로젝트 : 오버워치 실시간 영웅 선택 가이드 (Beta)
+### 프로젝트: 오버워치 실시간 영웅 선택 가이드 (Beta)
 
 <table>
 <tr>
@@ -13,9 +13,9 @@
 
 이번 판에 고를 영웅을 바로 추천하는 Windows 도구. 게임 화면에서 맵, 밴, 양 팀 조합을 읽어 계산
 
-- 맵·밴·아군·적군 자동 인식
-- 공식 통계 + 상성·시너지·조합으로 추천
-- 게임 위 작은 오버레이 창
+- 맵, 밴, 아군, 적군 자동 인식
+- 공식 통계와 상성, 시너지, 조합으로 추천
+- 같은 Wi-Fi의 폰으로 추천 확인
 
 <a href="https://github.com/no2thingmore/ow-map-picker-release/releases/latest"><img src="https://img.shields.io/github/v/release/no2thingmore/ow-map-picker-release?style=for-the-badge&label=%EB%B0%9B%EA%B8%B0&color=f99e1a&labelColor=1c2a42" alt="최신 버전 받기"></a>
 
@@ -23,7 +23,7 @@
 </tr>
 </table>
 
-### 🟧 사용하는 기술
+### 사용하는 기술
 
 <p>
 <img src="https://img.shields.io/badge/Claude_Code-1c2a42?style=for-the-badge&logo=claude&logoColor=f99e1a" alt="Claude Code">
